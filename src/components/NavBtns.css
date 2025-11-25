@@ -1,0 +1,40 @@
+.nav-btns {
+    position: fixed;
+    top: 50px;
+    right: 25px;
+    display: flex;
+    gap: 14px;
+    z-index: 20;
+}
+
+.nav-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.6);
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(6px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+
+    transition: all .25s ease;
+    box-shadow: 0 0 12px rgba(255,255,255,0.3);
+}
+
+.nav-btn:hover {
+    transform: scale(1.12);
+    background: rgba(255,255,255,0.25);
+    box-shadow: 0 0 20px rgba(255,255,255,0.5);
+    border-color: white;
+}
+
+.nav-arrow {
+    text-shadow: 0 0 6px rgba(0,0,0,0.8);
+}

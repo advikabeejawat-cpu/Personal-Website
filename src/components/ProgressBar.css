@@ -1,0 +1,17 @@
+.progress-wrapper {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background-color: #151414;
+    overflow: hidden;
+    z-index: 999999;  /* <- MUCH higher */
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #d8e6f1;
+    width: 0;
+    transition: width 0.3s ease;
+}
